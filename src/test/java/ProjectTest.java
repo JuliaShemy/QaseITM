@@ -26,7 +26,6 @@ public class ProjectTest extends BaseTest{
         $("#project-code").setValue(projectName);
         $(byText("Create project")).click();
         $(byText(projectName)).shouldBe(visible);//проверяем что создан
-
         $(byText("Projects")).click();
         deleteProject(projectName);
         $(byText(projectName)).shouldNot(exist);//проверяем что удален
